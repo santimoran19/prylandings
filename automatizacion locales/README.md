@@ -74,17 +74,3 @@ sujetos a cambio — confirmá en la [página oficial de precios](https://develo
   script en loop muy seguido para muchas ciudades. Si vas a automatizar corridas
   masivas, conviene levantar tu propia instancia de Overpass o pasarte a Google
   Places para volumen alto.
-
-## Próximos pasos sugeridos
-
-Este script resuelve la parte de "encontrar negocios". Lo que define si esto se
-convierte en ventas es el mensaje de contacto y el seguimiento. Puedo armar
-después:
-
-1. Plantillas de mensaje de WhatsApp/mail por rubro (con variantes A/B).
-2. Una planilla de seguimiento (CRM simple) con estados: contactado, respondió,
-   reunión agendada, cerrado, descartado.
-3. Un portfolio/landing propia para linkear en los mensajes (mostrar ejemplos
-   de trabajo genera mucha más conversión que un mensaje sin nada que mostrar).
-
-Avisame y seguimos con eso.
